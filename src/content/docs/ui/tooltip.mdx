@@ -1,0 +1,30 @@
+---
+title: Tooltip
+description: Examples for the Odinlin UI SDK Tooltip family in React and Vue.
+---
+
+import { OpenUIRenderReact } from '~/registry/components/openui-preview/openui-render-react';
+import { OpenUIRenderVue } from '~/registry/components/openui-preview/openui-render-vue';
+
+export const basicSource = `root = Tooltip({}, { children: [TooltipTrigger({}, { children: "Share" }, {}), TooltipContent({}, { children: "Anyone with the link can view" }, {})] }, {})`;
+export const sideSource = `root = Tooltip({ defaultOpen: true }, { children: [TooltipTrigger({}, { children: "Help" }, {}), TooltipContent({ side: "right" }, { children: "More information" }, {})] }, {})`;
+
+## Basic
+
+<OpenUIRenderReact client:only="react" source={basicSource} />
+<OpenUIRenderVue client:only="vue" source={basicSource} />
+
+<details>
+  <summary>OpenUI Lang</summary>
+  <pre><code>{basicSource}</code></pre>
+</details>
+
+## Positioned content
+
+<OpenUIRenderReact client:only="react" source={sideSource} />
+<OpenUIRenderVue client:only="vue" source={sideSource} />
+
+<details>
+  <summary>OpenUI Lang</summary>
+  <pre><code>{sideSource}</code></pre>
+</details>
