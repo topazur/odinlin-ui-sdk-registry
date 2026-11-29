@@ -1,0 +1,10 @@
+---
+title: Menu
+description: Examples for the Odinlin UI SDK Menu family in React and Vue.
+---
+import { OpenUIRenderReact } from '~/registry/components/openui-preview/openui-render-react';
+import { OpenUIRenderVue } from '~/registry/components/openui-preview/openui-render-vue';
+export const source = `root = Menu({}, { children: [MenuTrigger({}, { children: "Actions" }, {}), MenuContent({}, { children: [MenuItem({ value: "edit", label: "Edit" }, { children: "Edit" }, {}), MenuSeparator({}, {}, {}), MenuGroup({}, { children: [MenuGroupLabel({}, { children: "More" }, {}), MenuItem({ value: "delete", label: "Delete" }, { children: "Delete" }, {})] }, {})] }, {})] }, {})`;
+<OpenUIRenderReact client:only="react" source={source} />
+<OpenUIRenderVue client:only="vue" source={source} />
+<details><summary>OpenUI Lang</summary><pre><code>{source}</code></pre></details>

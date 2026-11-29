@@ -1,0 +1,4 @@
+/* @jsxImportSource vue */
+import type { PrimitiveVue } from '../../lib/vue-factory'; import { Menu as M, MenuContent as C, MenuGroup as G, MenuGroupLabel as GL, MenuItem as I, MenuSeparator as S, MenuTrigger as T } from '@ui-sdk/vue/menu'; import { defineComponent } from 'vue';
+function wrap(primitive:any,name:string){return defineComponent((p,c)=>{const Component=primitive; return()=> <Component {...c.attrs} {...p} v-slots={c.slots}/>},{name,inheritAttrs:false,props:primitive.props}) as any;}
+export const Menu=wrap(M,'Menu'); export const MenuContent=wrap(C,'MenuContent'); export const MenuGroup=wrap(G,'MenuGroup'); export const MenuGroupLabel=wrap(GL,'MenuGroupLabel'); export const MenuItem=wrap(I,'MenuItem'); export const MenuSeparator=wrap(S,'MenuSeparator'); export const MenuTrigger=wrap(T,'MenuTrigger');
