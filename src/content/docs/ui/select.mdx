@@ -1,0 +1,14 @@
+---
+title: Select
+description: Examples for the Odinlin UI SDK Select family in React and Vue.
+---
+
+import { OpenUIRenderReact } from '~/registry/components/openui-preview/openui-render-react';
+import { OpenUIRenderVue } from '~/registry/components/openui-preview/openui-render-vue';
+
+export const source = `root = Select({}, { children: [SelectTrigger({}, { children: [SelectValue({}, {}, {})] }, {}), SelectContent({}, { children: [SelectItem({ value: "viewer", label: "Viewer" }, { children: "Viewer" }, {}), SelectItemIndicator({}, {}, {})] }, {})] }, {})`;
+
+<OpenUIRenderReact client:only="react" source={source} />
+<OpenUIRenderVue client:only="vue" source={source} />
+
+<details><summary>OpenUI Lang</summary><pre><code>{source}</code></pre></details>
