@@ -1,0 +1,10 @@
+import { Menu as M, MenuContent as C, MenuGroup as G, MenuGroupLabel as GL, MenuItem as I, MenuSeparator as S, MenuTrigger as T } from '@ui-sdk/react/menu';
+import * as React from 'react';
+export type MenuProps=React.ComponentProps<typeof M>; export type MenuContentProps=React.ComponentProps<typeof C>; export type MenuGroupProps=React.ComponentProps<typeof G>; export type MenuGroupLabelProps=React.ComponentProps<typeof GL>; export type MenuItemProps=React.ComponentProps<typeof I>; export type MenuSeparatorProps=React.ComponentProps<typeof S>; export type MenuTriggerProps=React.ComponentProps<typeof T>;
+export const Menu=(p:MenuProps)=><M {...p}/>;
+export const MenuContent=React.forwardRef<HTMLDivElement,MenuContentProps>((p,r)=><C {...p} ref={r}/>);
+export const MenuGroup=React.forwardRef<HTMLDivElement,MenuGroupProps>((p,r)=><G {...p} ref={r}/>);
+export const MenuGroupLabel=React.forwardRef<HTMLDivElement,MenuGroupLabelProps>((p,r)=><GL {...p} ref={r}/>);
+export const MenuItem=React.forwardRef<HTMLDivElement,MenuItemProps>((p,r)=><I {...p} ref={r}/>);
+export const MenuSeparator=React.forwardRef<HTMLDivElement,MenuSeparatorProps>((p,r)=><S {...p} ref={r}/>);
+export const MenuTrigger=React.forwardRef<HTMLButtonElement,MenuTriggerProps>((p,r)=><T {...p} ref={r}/>);
